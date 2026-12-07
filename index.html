@@ -147,64 +147,75 @@ By choosing Stevenson Detail, you're supporting a local student and a small busi
 <img src="https://images.unsplash.com/photo-1492144534655-ae79c964c9d7?auto=format&fit=crop&w=700&q=80" alt="Vehicle exterior">
 </div>
 <p style="text-align:center;color:#999;margin-top:20px">
-Replace these sample photos with pictures of your own detailing work.
 </p>
 </section>
 
 <section class="contact" id="booking">
-<div class="heading">
-<h2>REQUEST AN APPOINTMENT</h2>
-<p>Tell us about your vehicle and the service you need.</p>
-</div>
-<form<form action="https://formsubmit.co/carter.l.stevenson@outlook.com" method="POST">
-  <input type="hidden" name="_subject" value="New Stevenson Detail Appointment Request">
-  <input type="hidden" name="_captcha" value="true">
+  <div class="heading">
+    <h2>REQUEST AN APPOINTMENT</h2>
+    <p>Tell us about your vehicle and the service you need.</p>
+  </div>
 
-  <!-- Keep your existing appointment fields here -->
+  <form action="https://formsubmit.co/carter.l.stevenson@outlook.com"
+        method="POST">
 
-  <button type="submit">Request Appointment</button>
-</form> >
-<input type="hidden" name="_subject" value="New Stevenson Detail Appointment Request">
-<input type="hidden" name="_captcha" value="true">
+    <input type="hidden" name="_subject"
+           value="New Stevenson Detail Appointment Request">
 
-<label>Full Name</label>
-<input type="text" name="Name" placeholder="Your name" required>
+    <input type="hidden" name="_captcha" value="false">
 
-<label>Phone Number</label>
-<input type="tel" name="Phone" placeholder="Your phone number" required>
+    <input type="hidden" name="_template" value="table">
 
-<label>Vehicle Year, Make & Model</label>
-<input type="text" name="Vehicle" placeholder="Example: 2022 Chevrolet Silverado" required>
+    <label>Full Name</label>
+    <input type="text" name="Name"
+           placeholder="Your name" required>
 
-<label>Vehicle Type</label>
-<select name="Vehicle Type" required>
-<option value="">Select vehicle type</option>
-<option>Car / Sedan</option>
-<option>Pickup Truck</option>
-<option>SUV</option>
-<option>Van / Minivan</option>
-<option>Other</option>
-</select>
+    <label>Phone Number</label>
+    <input type="tel" name="Phone"
+           placeholder="Your phone number" required>
 
-<label>Service Requested</label>
-<select name="Service" required>
-<option value="">Select a service</option>
-<option>Interior Detailing</option>
-<option>Exterior Detailing</option>
-<option>Full Detail</option>
-<option>Wax / Paint Protection</option>
-<option>Engine Bay Cleaning</option>
-</select>
+    <label>Vehicle Year, Make & Model</label>
+    <input type="text" name="Vehicle"
+           placeholder="Example: 2022 Chevrolet Silverado" required>
 
-<label>Preferred Appointment Date</label>
-<input type="date" name="Preferred Date" required>
+    <label>Vehicle Type</label>
+    <select name="Vehicle Type" required>
+      <option value="">Select vehicle type</option>
+      <option>Car / Sedan</option>
+      <option>Pickup Truck</option>
+      <option>SUV</option>
+      <option>Van / Minivan</option>
+      <option>Other</option>
+    </select>
 
-<label>Additional Information</label>
-<textarea name="Additional Information" rows="4" placeholder="Tell us anything else about your vehicle."></textarea>
+    <label>Service Requested</label>
+    <select name="Service" required>
+      <option value="">Select a service</option>
+      <option>Interior Detailing</option>
+      <option>Exterior Detailing</option>
+      <option>Full Detail</option>
+      <option>Wax / Paint Protection</option>
+      <option>Engine Bay Cleaning</option>
+    </select>
 
-<button class="button" type="submit">SUBMIT APPOINTMENT REQUEST</button>
-</form>
-<p style="color:#999;font-size:12px">Submitting a request does not confirm an appointment. We will contact you to confirm availability.</p>
+    <label>Preferred Appointment Date</label>
+    <input type="date" name="Preferred Date" required>
+
+    <label>Additional Information</label>
+    <textarea name="Additional Information"
+              rows="4"
+              placeholder="Tell us anything else about your vehicle."></textarea>
+
+    <button class="button" type="submit">
+      SUBMIT APPOINTMENT REQUEST
+    </button>
+
+  </form>
+
+  <p style="color:#999;font-size:12px">
+    Submitting a request does not confirm an appointment.
+    We will contact you to confirm availability.
+  </p>
 </section>
 
 <section id="contact">
