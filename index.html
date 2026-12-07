@@ -150,36 +150,32 @@ By choosing Stevenson Detail, you're supporting a local student and a small busi
 </p>
 </section>
 
+
 <section class="contact" id="booking">
   <div class="heading">
     <h2>REQUEST AN APPOINTMENT</h2>
     <p>Tell us about your vehicle and the service you need.</p>
   </div>
 
-  <form action="https://formsubmit.co/carter.l.stevenson@outlook.com"
-        method="POST">
+  <form action="https://formspree.io/f/mnpvnpva" method="POST">
 
     <input type="hidden" name="_subject"
            value="New Stevenson Detail Appointment Request">
 
-    <input type="hidden" name="_captcha" value="false">
-
-    <input type="hidden" name="_template" value="table">
-
     <label>Full Name</label>
-    <input type="text" name="Name"
+    <input type="text" name="name"
            placeholder="Your name" required>
 
     <label>Phone Number</label>
-    <input type="tel" name="Phone"
+    <input type="tel" name="phone"
            placeholder="Your phone number" required>
 
     <label>Vehicle Year, Make & Model</label>
-    <input type="text" name="Vehicle"
+    <input type="text" name="vehicle"
            placeholder="Example: 2022 Chevrolet Silverado" required>
 
     <label>Vehicle Type</label>
-    <select name="Vehicle Type" required>
+    <select name="vehicle_type" required>
       <option value="">Select vehicle type</option>
       <option>Car / Sedan</option>
       <option>Pickup Truck</option>
@@ -189,7 +185,7 @@ By choosing Stevenson Detail, you're supporting a local student and a small busi
     </select>
 
     <label>Service Requested</label>
-    <select name="Service" required>
+    <select name="service" required>
       <option value="">Select a service</option>
       <option>Interior Detailing</option>
       <option>Exterior Detailing</option>
@@ -199,18 +195,22 @@ By choosing Stevenson Detail, you're supporting a local student and a small busi
     </select>
 
     <label>Preferred Appointment Date</label>
-    <input type="date" name="Preferred Date" required>
+    <input type="date" name="preferred_date" required>
 
     <label>Additional Information</label>
-    <textarea name="Additional Information"
-              rows="4"
-              placeholder="Tell us anything else about your vehicle."></textarea>
+    <textarea name="message" rows="4"
+      placeholder="Tell us anything else about your vehicle."></textarea>
 
     <button class="button" type="submit">
       SUBMIT APPOINTMENT REQUEST
     </button>
-
   </form>
+
+  <p style="color:#999;font-size:12px">
+    Submitting a request does not confirm an appointment.
+    We will contact you to confirm availability.
+  </p>
+</section>
 
   <p style="color:#999;font-size:12px">
     Submitting a request does not confirm an appointment.
